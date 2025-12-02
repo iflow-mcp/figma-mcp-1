@@ -1,5 +1,5 @@
 {
-  "name": "figma-mcp",
+  "name": "@iflow-mcp/figma-mcp",
   "version": "0.1.4",
   "description": "ModelContextProtocol server for Figma",
   "type": "module",
